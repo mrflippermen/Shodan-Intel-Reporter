@@ -57,7 +57,7 @@ Shodan provides the data, **Shodan Intel Reporter provides the analysis**. Ideal
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/Shodan-Intel-Reporter.git
+git clone https://github.com/mrflippermen/Shodan-Intel-Reporter.git
 cd Shodan-Intel-Reporter
 pip install -r requirements.txt
 ```
@@ -171,7 +171,7 @@ Shodan-Intel-Reporter/
 ### Instalación
 
 ```bash
-git clone https://github.com/yourusername/Shodan-Intel-Reporter.git
+git clone https://github.com/mrflippermen/Shodan-Intel-Reporter.git
 cd Shodan-Intel-Reporter
 pip install -r requirements.txt
 ```

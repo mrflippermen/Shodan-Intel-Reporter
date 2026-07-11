@@ -28,7 +28,7 @@ from dataclasses import dataclass, asdict
 from collections import Counter, defaultdict
 
 try:
-   from reportlab.lib.pagesizes import letter
+    from reportlab.lib.pagesizes import letter
     from reportlab.pdfgen import canvas
     from reportlab.lib import colors
     from reportlab.platypus import (
